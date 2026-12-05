@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northfield Institute Events — Fests, Workshops &amp; Sports</title>
+  <meta name="description" content="Browse and register for upcoming college events at Northfield Institute: tech fests, cultural nights, workshops and sports meets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <nav class="nav wrap">
+      <a class="brand" href="#top">Northfield<span>.events</span></a>
+
+      <ul class="nav__links">
+        <li><a href="#events">Events</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+
+      <a class="btn btn--primary btn--sm" href="#register">Sign up</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap">
+    <div class="hero__copy">
+      <p class="badge">Spring semester 2027</p>
+      <h1 class="hero__title">Every fest, workshop &amp; match — <span>in one place.</span></h1>
+      <p class="hero__text">Discover what's happening on campus, save your seat in seconds, and never miss an event again.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--glow" href="#events">Browse events</a>
+        <a class="btn btn--outline" href="#register">Register now</a>
+      </div>
+    </div>
+
+    <ul class="stats">
+      <li class="stat"><span class="stat__num">40+</span><span class="stat__label">Events this term</span></li>
+      <li class="stat"><span class="stat__num">3.2k</span><span class="stat__label">Students registered</span></li>
+      <li class="stat"><span class="stat__num">18</span><span class="stat__label">Student clubs</span></li>
+      <li class="stat"><span class="stat__num">6</span><span class="stat__label">Venues</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ EVENTS (CSS-only filter) ============ -->
+  <section class="events" id="events">
+    <div class="wrap">
+
+      <!-- The radios below do the filtering. No JavaScript. -->
+      <input class="filter" type="radio" name="category" id="cat-all" checked />
+      <input class="filter" type="radio" name="category" id="cat-technical" />
+      <input class="filter" type="radio" name="category" id="cat-cultural" />
+      <input class="filter" type="radio" name="category" id="cat-sports" />
+      <input class="filter" type="radio" name="category" id="cat-workshop" />
+
+      <div class="events__head">
+        <h2 class="section-title">Upcoming events</h2>
+        <div class="filters">
+          <label for="cat-all">All</label>
+          <label for="cat-technical">Technical</label>
+          <label for="cat-cultural">Cultural</label>
+          <label for="cat-sports">Sports</label>
+          <label for="cat-workshop">Workshop</label>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card card--technical">
+          <div class="card__top"><span class="tag">Technical</span><span class="seats">120 seats</span></div>
+          <h3 class="card__title">CodeStorm Hackathon</h3>
+          <p class="card__desc">24 hours, teams of four, real problems from local startups.</p>
+          <div class="card__foot">
+            <span class="card__meta"><b>Jan 12</b> · CS Block, Lab 3</span>
+            <a class="card__link" href="#register">Register →</a>
+          </div>
+        </article>
+
+        <article class="card card--cultural">
+          <div class="card__top"><span class="tag">Cultural</span><span class="seats">600 seats</span></div>
+          <h3 class="card__title">Rhythm Night</h3>
+          <p class="card__desc">Bands, dance crews and solo acts on the main stage.</p>
+          <div class="card__foot">
+            <span class="card__meta"><b>Jan 18</b> · Open Air Theatre</span>
+            <a class="card__link" href="#register">Register →</a>
+          </div>
+        </article>
+
+        <article class="card card--workshop">
+          <div class="card__top"><span class="tag">Workshop</span><span class="seats">80 seats</span></div>
+          <h3 class="card__title">Intro to Generative AI</h3>
+          <p class="card__desc">Hands-on session building your first AI-powered app.</p>
+          <div class="card__foot">
+            <span class="card__meta"><b>Jan 22</b> · Seminar Hall B</span>
+            <a class="card__link" href="#register">Register →</a>
+          </div>
+        </article>
+
+        <article class="card card--sports">
+          <div class="card__top"><span class="tag">Sports</span><span class="seats">200 seats</span></div>
+          <h3 class="card__title">Inter-Dept Cricket Cup</h3>
+          <p class="card__desc">Eight departments, one trophy. Knockout format.</p>
+          <div class="card__foot">
+            <span class="card__meta"><b>Feb 02</b> · Main Ground</span>
+            <a class="card__link" href="#register">Register →</a>
+          </div>
+        </article>
+
+        <article class="card card--technical">
+          <div class="card__top"><span class="tag">Technical</span><span class="seats">150 seats</span></div>
+          <h3 class="card__title">RoboWars</h3>
+          <p class="card__desc">Build, battle and survive the arena.</p>
+          <div class="card__foot">
+            <span class="card__meta"><b>Feb 09</b> · Mechanical Workshop</span>
+            <a class="card__link" href="#register">Register →</a>
+          </div>
+        </article>
+
+        <article class="card card--workshop">
+          <div class="card__top"><span class="tag">Workshop</span><span class="seats">40 seats</span></div>
+          <h3 class="card__title">Photography Walk</h3>
+          <p class="card__desc">Learn composition and light with the photo club.</p>
+          <div class="card__foot">
+            <span class="card__meta"><b>Feb 14</b> · Campus Gate</span>
+            <a class="card__link" href="#register">Register →</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SCHEDULE ============ -->
+  <section class="schedule wrap" id="schedule">
+    <h2 class="section-title">Schedule</h2>
+    <ol class="timetable">
+      <li class="slot">
+        <div class="slot__date"><span class="slot__day-name">Mon</span><span class="slot__day">Jan 12</span></div>
+        <div class="slot__name">CodeStorm Hackathon</div>
+        <div class="slot__venue">CS Block, Lab 3</div>
+      </li>
+      <li class="slot">
+        <div class="slot__date"><span class="slot__day-name">Sun</span><span class="slot__day">Jan 18</span></div>
+        <div class="slot__name">Rhythm Night</div>
+        <div class="slot__venue">Open Air Theatre</div>
+      </li>
+      <li class="slot">
+        <div class="slot__date"><span class="slot__day-name">Thu</span><span class="slot__day">Jan 22</span></div>
+        <div class="slot__name">Intro to Generative AI</div>
+        <div class="slot__venue">Seminar Hall B</div>
+      </li>
+      <li class="slot">
+        <div class="slot__date"><span class="slot__day-name">Mon</span><span class="slot__day">Feb 02</span></div>
+        <div class="slot__name">Inter-Dept Cricket Cup</div>
+        <div class="slot__venue">Main Ground</div>
+      </li>
+      <li class="slot">
+        <div class="slot__date"><span class="slot__day-name">Mon</span><span class="slot__day">Feb 09</span></div>
+        <div class="slot__name">RoboWars</div>
+        <div class="slot__venue">Mechanical Workshop</div>
+      </li>
+      <li class="slot">
+        <div class="slot__date"><span class="slot__day-name">Sat</span><span class="slot__day">Feb 14</span></div>
+        <div class="slot__name">Photography Walk</div>
+        <div class="slot__venue">Campus Gate</div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ REGISTER ============ -->
+  <section class="register" id="register">
+    <div class="wrap register__inner">
+      <div class="register__copy">
+        <h2 class="section-title">Save your seat</h2>
+        <p class="register__text">Fill in your details and pick an event. You'll get your entry pass from the events office.</p>
+      </div>
+
+      <form class="form" action="#" method="post">
+        <label class="field">Full name
+          <input name="name" type="text" required placeholder="Your name" />
+        </label>
+        <label class="field">College email
+          <input name="email" type="email" required placeholder="you@college.edu" />
+        </label>
+        <label class="field">Department
+          <input name="dept" type="text" required placeholder="e.g. Computer Science" />
+        </label>
+        <label class="field">Event
+          <select name="event" required>
+            <option value="CodeStorm Hackathon">CodeStorm Hackathon — Jan 12</option>
+            <option value="Rhythm Night">Rhythm Night — Jan 18</option>
+            <option value="Intro to Generative AI">Intro to Generative AI — Jan 22</option>
+            <option value="Inter-Dept Cricket Cup">Inter-Dept Cricket Cup — Feb 02</option>
+            <option value="RoboWars">RoboWars — Feb 09</option>
+            <option value="Photography Walk">Photography Walk — Feb 14</option>
+          </select>
+        </label>
+        <button class="btn btn--primary btn--block" type="submit">Register</button>
+        <p class="form__note">This demo form does not save your answers yet — it only shows a browser validation check.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer wrap">
+    <p>© 2027 Northfield Institute · Student Activities Office</p>
+  </footer>
+
+</body>
+</html>
